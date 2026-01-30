@@ -2,24 +2,63 @@ ASSIGNMENT WORK OF INTERNSHIP.
 
 1.Differnce between HTTP and HTTPS.
 A.) HTTP and HTTPS are both protocols for loading web pages, but HTTPS adds encryption and identity verification to make communication secure.
-HTTPHTTPSDefinitionHTTP (Hypertext Transfer Protocol): Rules for how browsers and servers send and receive web data in plain text.
-HTTPS (Hypertext Transfer Protocol Secure): HTTP plus an encryption layer (SSL/TLS) so data is sent securely.SecurityHTTP sends data as readable plain text, so attackers can intercept or modify it.?
-HTTPS encrypts data using SSL/TLS, protecting it from eavesdropping and tampering.?Identity/TrustHTTP does not verify the serverís identity.HTTPS uses digital certificates to verify the server, giving the padlock icon and ìhttps://î in the address barPorts & URLíSHTTP usually uses port 80 and URLs start with†http://.HTTPS usually uses port 443 and URLs start with†https://.Typical usageHTTP may be used for non-sensitive, internal, or legacy content (though less common now).HTTPS is recommended for almost all sites, especially for logins, payments, and any user data.
+
+HTTP
+HTTPS
+Definition
+HTTP (Hypertext Transfer Protocol): Rules for how browsers and servers send and receive web data in plain text.
+
+HTTPS (Hypertext Transfer Protocol Secure): HTTP plus an encryption layer (SSL/TLS) so data is sent securely.
+Security
+HTTP sends data as readable plain text, so attackers can intercept or modify it.?
+
+HTTPS encrypts data using SSL/TLS, protecting it from eavesdropping and tampering.?
+Identity/Trust
+HTTP does not verify the server‚Äôs identity.
+HTTPS uses digital certificates to verify the server, giving the padlock icon and ‚Äúhttps://‚Äù in the address bar
+Ports & URL‚ÄôS
+HTTP usually uses port 80 and URLs start with¬†http://.
+HTTPS usually uses port 443 and URLs start with¬†https://.
+Typical usage
+HTTP may be used for non-sensitive, internal, or legacy content (though less common now).
+HTTPS is recommended for almost all sites, especially for logins, payments, and any user data.
+
 
 2.) Define Web Architecture  &DNS.
 A.) Web architecture refers to the high-level structure and organization of the World Wide Web as a whole, including how core components like browsers, web servers, DNS systems, HTTP/HTTPS protocols, and content delivery networks interact globally to deliver web content to users.
-DNS (Domain Name System)†is the internet's phonebook that translates human-readable domain names (like†google.com) into machine-readable IP addresses (like†142.250.190.78) so browsers can locate and connect to web servers.
+DNS (Domain Name System)¬†is the internet's phonebook that translates human-readable domain names (like¬†google.com) into machine-readable IP addresses (like¬†142.250.190.78) so browsers can locate and connect to web servers.
 
 3.) Difference between ARIA & WAI ARIA.
 A.)
-AspectARIAWAI-ARIAFull NameAccessible Rich Internet ApplicationsWeb Accessibility Initiative†- Accessible Rich Internet ApplicationsDefinitionTechnical specification (attributes like†role,†aria-label)W3C†initiative/framework†that†includes†the ARIA specificationScopeHTML attributes for roles, states, propertiesComplete†WAI standards suite†(ARIA + practices, authoring guidelines)Usage<div role="button" aria-label="Close">X</div>The†umbrella term†covering ARIA 1.0, 1.1, 1.2 specsRelationshipPart of†WAI-ARIAContains†ARIA + additional docs (Core AAM, HTML-AAM)Examplearia-hidden="true"†attributeWAI-ARIA 1.2 specification documentSimple rule: ARIA = the†code attributes†you write. WAI-ARIA = the†complete W3C standard†(including ARIA)
+Aspect
+ARIA
+WAI-ARIA
+Full Name
+Accessible Rich Internet Applications
+Web Accessibility Initiative¬†- Accessible Rich Internet Applications
+Definition
+Technical specification (attributes like¬†role,¬†aria-label)
+W3C¬†initiative/framework¬†that¬†includes¬†the ARIA specification
+Scope
+HTML attributes for roles, states, properties
+Complete¬†WAI standards suite¬†(ARIA + practices, authoring guidelines)
+Usage
+<div role="button" aria-label="Close">X</div>
+The¬†umbrella term¬†covering ARIA 1.0, 1.1, 1.2 specs
+Relationship
+Part of¬†WAI-ARIA
+Contains¬†ARIA + additional docs (Core AAM, HTML-AAM)
+Example
+aria-hidden="true"¬†attribute
+WAI-ARIA 1.2 specification document
+Simple rule: ARIA = the¬†code attributes¬†you write. WAI-ARIA = the¬†complete W3C standard¬†(including ARIA)
 
 4.) How Arithmetic & Concatenation operators work in browser.
 A.)
 Arithmetic operator :In browsers work through the JavaScript engine (V8 in Chrome, Spider Monkey in Firefox) following ECMAScript standards. They perform math on numbers with automatic type conversion.?
 How browsers execute arithmetic
-ï Type coercion: Strings convert to numbers automatically (except for†+†with strings).
-2. NaN handling: Invalid math returns†NaN.
+‚Ä¢ Type coercion: Strings convert to numbers automatically (except for¬†+¬†with strings).
+2. NaN handling: Invalid math returns¬†NaN.
 3. Floating point precision: Uses IEEE 754 double precision.
 
 concatenation in browsers uses the + operator, which automatically triggers when any operand is a string. Unlike other arithmetic operators, + prioritizes string joining over numeric addition.
@@ -232,9 +271,9 @@ CODE-5. Multiplication Tables.
 let tableNum = 7;
 console.log(`=== ${tableNum} Table ===`);
 for(let i = 1; i <= 10; i++) {
-    console.log(`${tableNum} ◊ ${i} = ${tableNum * i}`);
+    console.log(`${tableNum} √ó ${i} = ${tableNum * i}`);
 }
-// Output: 7 ◊ 1 = 7, 7 ◊ 2 = 14... 
+// Output: 7 √ó 1 = 7, 7 √ó 2 = 14... 
 
 CODE-6.Reverse Countdown.
 console.log("=== Countdown 10-1 ===");
@@ -282,7 +321,7 @@ console.log(`=== ${n}! Calculation ===`);
 let i = 1;
 while(i <= n) {
     factorial *= i;
-    console.log(`${i} ◊ ${factorial}`);
+    console.log(`${i} √ó ${factorial}`);
     i++;
 }
 console.log(`${n}! = ${factorial}`); // 120 
@@ -484,3 +523,199 @@ npx create-react-app myApp
 
 npm installs and manages packages.
 npx runs packages without global installation.
+
+1. Architecture of V8 Engine
+
+The V8 Engine is Google‚Äôs high-performance JavaScript engine, written in C++, and used in Google Chrome and Node.js. Its main job is to execute JavaScript code efficiently.
+
+Key Components of V8 Architecture:
+
+Parser
+
+Converts JavaScript code into an Abstract Syntax Tree (AST).
+
+Checks syntax and structure of the code.
+
+Example:
+
+let x = 10;
+
+
+is parsed into tokens and then into AST.
+
+Ignition (Interpreter)
+
+Converts AST into bytecode.
+
+Executes bytecode line by line.
+
+Starts execution quickly (fast startup).
+
+TurboFan (Optimizing Compiler)
+
+Optimizes frequently executed code (hot code).
+
+Converts bytecode into machine code.
+
+Improves performance by removing unnecessary checks.
+
+Garbage Collector
+
+Manages memory automatically.
+
+Removes unused objects to prevent memory leaks.
+
+Uses techniques like Mark & Sweep and Generational GC.
+
+Heap and Stack
+
+Heap: Stores objects, functions, closures.
+
+Stack: Stores execution contexts and function calls.
+
+Working Flow of V8:
+
+JavaScript Code ‚Üí Parser ‚Üí AST ‚Üí Ignition (Bytecode) ‚Üí TurboFan (Optimized Machine Code)
+
+Advantages of V8
+
+Very fast execution
+
+JIT (Just-In-Time) compilation
+
+Efficient memory management
+
+Conclusion:
+V8 makes JavaScript fast enough to run large applications, servers, and even operating systems.
+
+2. How Asynchronous Works in JavaScript
+
+JavaScript is single-threaded, meaning it can execute only one task at a time. Still, it handles asynchronous operations efficiently using the Event Loop.
+
+Key Concepts:
+
+Call Stack
+
+Executes synchronous code.
+
+Follows LIFO (Last In First Out).
+
+Web APIs
+
+Provided by the browser.
+
+Handle async tasks like:
+
+setTimeout
+
+fetch
+
+DOM events
+
+Callback Queue
+
+Stores callbacks from Web APIs.
+
+Example: setTimeout.
+
+Microtask Queue
+
+Stores Promises and async/await.
+
+Has higher priority than callback queue.
+
+Event Loop
+
+Continuously checks:
+
+Is call stack empty?
+
+If yes, moves tasks from queue to stack.
+
+Example:
+console.log("Start");
+
+setTimeout(() => {
+  console.log("Timeout");
+}, 0);
+
+Promise.resolve().then(() => {
+  console.log("Promise");
+});
+
+console.log("End");
+
+Output:
+Start
+End
+Promise
+Timeout
+
+Why?
+
+Promise goes to microtask queue
+
+setTimeout goes to callback queue
+
+Microtasks execute first
+
+Conclusion:
+Asynchronous JavaScript allows non-blocking behavior using Event Loop, making applications fast and responsive.
+
+3. Difference Between Spread Operator and Rest Operator
+
+Both Spread (...) and Rest (...) use the same syntax but have different purposes.
+
+Spread Operator (...)
+
+Used to expand elements.
+
+Use Cases:
+
+Copy arrays
+
+let arr1 = [1, 2];
+let arr2 = [...arr1, 3];
+
+
+Merge arrays
+
+let a = [1];
+let b = [2];
+let c = [...a, ...b];
+
+
+Copy objects
+
+let obj = { a: 1 };
+let newObj = { ...obj, b: 2 };
+
+Rest Operator (...)
+
+Used to collect elements into an array.
+
+Use Cases:
+
+Function parameters
+
+function sum(...numbers) {
+  return numbers.reduce((a, b) => a + b);
+}
+
+
+Destructuring
+
+let [a, ...rest] = [1, 2, 3];
+
+Key Differences:
+Spread	Rest
+Expands values	Collects values
+Used while calling	Used in function definition
+Used on right side	Used on left side
+
+Conclusion:
+
+Spread ‚Üí breaks data
+
+Rest ‚Üí collects data
+Both improve code readability and flexibility.
